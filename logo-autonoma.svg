@@ -1,0 +1,8 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="30" fill="white"/>
+  <path d="M54 148C126 67 227 59 298 121C356 172 409 177 503 121C543 98 584 85 632 89C583 31 507 16 429 52C376 76 337 114 292 153C221 214 126 211 54 148Z" fill="#A99B8C"/>
+  <path d="M224 163C314 214 400 188 476 142C543 101 604 92 632 118C601 43 524 8 429 47C371 70 330 109 287 148C252 180 220 176 224 163Z" fill="#F58220"/>
+  <path d="M70 212C143 310 287 364 414 332C507 309 580 255 625 167C522 252 411 253 294 211C208 179 135 184 70 212Z" fill="#A99B8C"/>
+  <text x="320" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="900" fill="#101010">AUTONOMA</text>
+  <text x="320" y="389" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#F58220">UNIVERSIDAD</text>
+</svg>

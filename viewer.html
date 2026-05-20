@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Publica - Bitacora Autonoma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section id="viewerLoginPage" class="login-page">
+      <div class="login-visual">
+        <p class="eyebrow">Visualizacion</p>
+        <h2>Consulta las 16 secciones publicadas de la bitacora.</h2>
+        <div class="feature-strip">
+          <span>Resultados</span>
+          <span>Resumenes</span>
+          <span>Imagenes</span>
+        </div>
+      </div>
+
+      <div class="login-panel" aria-label="Inicio de sesion visualizacion">
+        <div class="login-card-head">
+          <img class="login-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <p class="eyebrow">Acceso de lectura</p>
+          <h1>Ingreso a visualizacion</h1>
+        </div>
+
+        <form id="viewerLoginForm" class="login-form">
+          <label for="viewerUsername">Usuario</label>
+          <input id="viewerUsername" type="text" placeholder="Ingresa tu usuario" autocomplete="username" required>
+
+          <label for="viewerPassword">Contrasena</label>
+          <input id="viewerPassword" type="password" placeholder="Ingresa tu contrasena" autocomplete="current-password" required>
+
+          <p id="viewerMessage" class="message" aria-live="polite"></p>
+          <button type="submit">Ingresar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="viewerPage" class="journal-page hidden">
+      <header class="app-header">
+        <div class="brand app-brand">
+          <img class="brand-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <div>
+            <p class="eyebrow">Vista solo lectura</p>
+            <h1>Bitacora Multimodal</h1>
+          </div>
+        </div>
+        <nav class="top-actions">
+          <a class="ghost-link" href="index.html">Inicio</a>
+          <a class="ghost-link" href="admin.html">Administrador</a>
+          <button id="viewerLogoutButton" class="ghost-button" type="button">Salir</button>
+        </nav>
+      </header>
+
+      <section class="viewer-tools">
+        <div>
+          <h2>16 secciones</h2>
+          <p>Consulta resultados de aprendizaje, resumenes e imagenes publicadas.</p>
+        </div>
+        <label class="search-box" for="viewerSearch">
+          <span>Buscar</span>
+          <input id="viewerSearch" type="search" placeholder="Buscar por seccion, resultado o resumen">
+        </label>
+      </section>
+
+      <section id="viewerGrid" class="viewer-grid" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>

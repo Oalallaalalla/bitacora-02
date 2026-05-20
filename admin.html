@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador - Bitacora Autonoma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section id="loginPage" class="login-page">
+      <div class="login-visual">
+        <p class="eyebrow">Administrador</p>
+        <h2>Gestiona las 16 secciones de la bitacora multimodal.</h2>
+        <div class="feature-strip">
+          <span>Resultados</span>
+          <span>Resumenes</span>
+          <span>Imagenes</span>
+        </div>
+      </div>
+
+      <div class="login-panel" aria-label="Inicio de sesion">
+        <div class="login-card-head">
+          <img class="login-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <p class="eyebrow">Acceso privado</p>
+          <h1>Panel administrador</h1>
+        </div>
+
+        <form id="loginForm" class="login-form">
+          <label for="username">Usuario</label>
+          <input id="username" type="text" placeholder="Ingresa tu usuario" autocomplete="username" required>
+
+          <label for="password">Contrasena</label>
+          <input id="password" type="password" placeholder="Ingresa tu contrasena" autocomplete="current-password" required>
+
+          <p id="message" class="message" aria-live="polite"></p>
+          <button type="submit">Ingresar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="adminPage" class="journal-page hidden" aria-label="Panel administrador">
+      <header class="app-header">
+        <div class="brand app-brand">
+          <img class="brand-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <div>
+            <p class="eyebrow">Modo administrador</p>
+            <h1>Bitacora Multimodal</h1>
+          </div>
+        </div>
+        <nav class="top-actions">
+          <a class="ghost-link" href="index.html">Inicio</a>
+          <a class="ghost-link" href="viewer.html">Ver publico</a>
+          <button id="logoutButton" class="ghost-button" type="button">Salir</button>
+        </nav>
+      </header>
+
+      <section class="section-shell">
+        <aside class="section-nav">
+          <p class="eyebrow">Secciones</p>
+          <div id="sectionNav"></div>
+        </aside>
+
+        <section class="editor-panel">
+          <div class="panel-title">
+            <span id="currentBadge" class="pill">Seccion 1</span>
+            <h2 id="currentTitle">Seccion 1</h2>
+          </div>
+
+          <form id="sectionForm" class="section-form">
+            <label for="learningResult">Resultados de aprendizaje</label>
+            <textarea id="learningResult" placeholder="Escribe los resultados de aprendizaje de esta seccion..." required></textarea>
+
+            <label for="summary">Resumen</label>
+            <textarea id="summary" placeholder="Escribe un resumen claro de la seccion..." required></textarea>
+
+            <label for="imageInput">Cargar imagen</label>
+            <input id="imageInput" type="file" accept="image/*">
+
+            <div id="imagePreview" class="image-preview empty">Sin imagen cargada</div>
+
+            <button type="submit">Guardar seccion</button>
+            <p id="saveMessage" class="save-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
